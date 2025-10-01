@@ -1,4 +1,9 @@
-# Atelier Keakr - système de recommandation
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# ATELIER KEAKR – SYSTÈME DE RECOMMANDATION APPLIQUÉ AUX CLIPS DE MUSIQUE URBAINE - 2022/03/24
 
 Cette atelier visait à réunir les membres de la communauté autour du sujet des systmèes de recommandation **et** en utilisant les données utilisateurs anonymisées de Keakr.  
 L'atelier s'est tenu sur toute la journée (ensoleillée) du 24 mars 2022, avec la présentation et l'exploration des données le matin, et le développement l'après-midi.  
